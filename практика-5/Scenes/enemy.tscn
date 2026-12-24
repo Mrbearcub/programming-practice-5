@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://bpwipwex5g7yw"]
+
+[ext_resource type="Script" uid="uid://bfvcorkqo31om" path="res://Scripts/Enemy.cs" id="1_hghv2"]
+
+[sub_resource type="Gradient" id="Gradient_hghv2"]
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_rtcfd"]
+gradient = SubResource("Gradient_hghv2")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_l7m5p"]
+
+[node name="Enemy" type="CharacterBody2D" unique_id=361337499 node_paths=PackedStringArray("sprite2D")]
+script = ExtResource("1_hghv2")
+sprite2D = NodePath("Sprite2D")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=428462771]
+texture = SubResource("GradientTexture2D_rtcfd")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1742697527]
+shape = SubResource("RectangleShape2D_l7m5p")

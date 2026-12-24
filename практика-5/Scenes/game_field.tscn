@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://bgycm26bnffu2"]
+
+[ext_resource type="Script" uid="uid://luiq6s2b8cin" path="res://Scripts/EnemySpawner.cs" id="1_7vwt3"]
+
+[sub_resource type="Gradient" id="Gradient_5crqb"]
+colors = PackedColorArray(0, 0.2, 0, 1, 0, 0.54509807, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_hf7dp"]
+gradient = SubResource("Gradient_5crqb")
+
+[node name="GameField" type="Node2D" unique_id=1040160597]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=976423617]
+position = Vector2(710, 329)
+scale = Vector2(23.1875, 11.28125)
+texture = SubResource("GradientTexture2D_hf7dp")
+
+[node name="EnemySpawner" type="Node2D" parent="." unique_id=1484912814]
+position = Vector2(750, 327)
+script = ExtResource("1_7vwt3")
